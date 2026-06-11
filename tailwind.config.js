@@ -8,6 +8,7 @@ export default {
     extend: {
       colors: {
         'laser-red': '#ff3b30',
+        'laser-orange': '#ff9500',
         'laser-green': '#34c759',
         'laser-blue': '#007aff',
         'laser-yellow': '#ffcc00',

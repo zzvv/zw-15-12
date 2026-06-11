@@ -1,7 +1,22 @@
+export const DIFFICULTY = {
+  EASY: 'easy',
+  MEDIUM: 'medium',
+  HARD: 'hard',
+  EXPERT: 'expert',
+};
+
+export const DIFFICULTY_META = {
+  [DIFFICULTY.EASY]: { label: '简单', color: 'laser-green', bgColor: 'bg-green-500/10', borderColor: 'border-green-500/30', textColor: 'text-green-400' },
+  [DIFFICULTY.MEDIUM]: { label: '中等', color: 'laser-yellow', bgColor: 'bg-yellow-500/10', borderColor: 'border-yellow-500/30', textColor: 'text-yellow-400' },
+  [DIFFICULTY.HARD]: { label: '困难', color: 'laser-orange', bgColor: 'bg-orange-500/10', borderColor: 'border-orange-500/30', textColor: 'text-orange-400' },
+  [DIFFICULTY.EXPERT]: { label: '专家', color: 'laser-red', bgColor: 'bg-red-500/10', borderColor: 'border-red-500/30', textColor: 'text-red-400' },
+};
+
 export const LEVELS = [
   {
     id: 1,
     name: '初识光路',
+    difficulty: DIFFICULTY.EASY,
     description: '让光线直接照射到目标上',
     width: 900,
     height: 640,
@@ -19,6 +34,7 @@ export const LEVELS = [
   {
     id: 2,
     name: '镜面反射',
+    difficulty: DIFFICULTY.EASY,
     description: '用镜子改变光的方向',
     width: 900,
     height: 640,
@@ -40,6 +56,7 @@ export const LEVELS = [
   {
     id: 3,
     name: '两次转折',
+    difficulty: DIFFICULTY.EASY,
     description: '需要两面镜子才能把光送到目标',
     width: 900,
     height: 640,
@@ -62,6 +79,7 @@ export const LEVELS = [
   {
     id: 4,
     name: '色彩过滤',
+    difficulty: DIFFICULTY.MEDIUM,
     description: '目标只接受红光，过滤掉多余的颜色',
     width: 900,
     height: 640,
@@ -81,6 +99,7 @@ export const LEVELS = [
   {
     id: 5,
     name: '分光之道',
+    difficulty: DIFFICULTY.MEDIUM,
     description: '用一个光源同时点亮两个目标',
     width: 900,
     height: 640,
@@ -104,6 +123,7 @@ export const LEVELS = [
   {
     id: 6,
     name: '棱镜分色',
+    difficulty: DIFFICULTY.MEDIUM,
     description: '用棱镜把白光分成彩虹，点亮三个目标',
     width: 900,
     height: 640,
@@ -131,6 +151,7 @@ export const LEVELS = [
   {
     id: 7,
     name: '穿越之门',
+    difficulty: DIFFICULTY.HARD,
     description: '利用传送门把光送到障碍物后面',
     width: 900,
     height: 640,
@@ -156,6 +177,7 @@ export const LEVELS = [
   {
     id: 8,
     name: '双色谜题',
+    difficulty: DIFFICULTY.HARD,
     description: '混合两种颜色，点亮紫色目标',
     width: 900,
     height: 640,
@@ -182,6 +204,7 @@ export const LEVELS = [
   {
     id: 9,
     name: '精密反射',
+    difficulty: DIFFICULTY.EXPERT,
     description: '三面镜子，精确角度是关键',
     width: 900,
     height: 640,
@@ -205,6 +228,7 @@ export const LEVELS = [
   {
     id: 10,
     name: '终极工程师',
+    difficulty: DIFFICULTY.EXPERT,
     description: '综合运用所有光学元件',
     width: 900,
     height: 640,

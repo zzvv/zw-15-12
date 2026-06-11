@@ -1,4 +1,15 @@
 import { ArrowLeft, RotateCcw, HelpCircle, Target } from 'lucide-react'
+import { DIFFICULTY_META } from '../game/levels'
+
+function DifficultyBadge({ difficulty }) {
+  const meta = DIFFICULTY_META[difficulty]
+  if (!meta) return null
+  return (
+    <span className={`rounded-md border font-medium text-[10px] px-1.5 py-0.5 ${meta.bgColor} ${meta.borderColor} ${meta.textColor}`}>
+      {meta.label}
+    </span>
+  )
+}
 
 export default function LevelInfo({ level, activatedCount, totalTargets, won, onBack, onReset, onHint }) {
   return (
@@ -12,9 +23,12 @@ export default function LevelInfo({ level, activatedCount, totalTargets, won, on
           <ArrowLeft className="w-5 h-5" />
         </button>
         <div>
-          <h2 className="text-sm font-bold text-white leading-tight">
-            {String(level.id).padStart(2, '0')}. {level.name}
-          </h2>
+          <div className="flex items-center gap-2">
+            <h2 className="text-sm font-bold text-white leading-tight">
+              {String(level.id).padStart(2, '0')}. {level.name}
+            </h2>
+            {level.difficulty && <DifficultyBadge difficulty={level.difficulty} />}
+          </div>
           <p className="text-xs text-gray-500 leading-tight">{level.description}</p>
         </div>
       </div>
